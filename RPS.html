@@ -5,30 +5,82 @@
     <meta charset="UTF-8">
     <meta name="author" content="Patrick">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="RPS.css">
+    <link rel="stylesheet" href="/RPS.css">
     <title>javascript assignment</title>
 </head>
 
 <body>
 
     <main>
-        <div class="header">
-            ROCK - PAPER - SCISSORS
+        <header class="header">
+            <h1>WELCOME TO MY ROCK, PAPER, SCISSORS GAME</h1>
+            <nav>
+                <a href="#game">GAME</a>
+                <a href="#scoreDisplay">SCORES</a>
+                <a href="#displays">CHOICES</a>
+            </nav>
+        </header>
+
+        <div class="how-to">
+            <h2>HOW TO PLAY</h2>
+            <nav>
+                <ul>
+                    <li>
+                        You pick between rock, paper and scissors
+                    </li>
+                    <li>
+                        if you choose paper and the computer chooses scissors, You Lose
+                    </li>
+                    <li>
+                        if you choose rock and the computer chooses paper, you lose
+                    </li>
+                    <li>
+                        If you choose scissors and the computer chooses rock you lose
+                    </li>
+                    <li>
+                        If you do the opposite of those things above, you win!
+                    </li>
+                </ul>
+            </nav>
         </div>
 
-        <div class="choices">
-            <button class="rock" onclick="playGame('rock')"> rock</button>
-            <button class="paper" onclick="playGame('paper')">paper</button>
-            <button class="scissors" onclick="playGame('scissors')">scissors</button>
+        <div class="game" id="game">
+            <div class="gameHeader">
+                <h1>ROCK - PAPER - SCISSORS</h1>
+            </div>
+
+            <div id="choices">
+                <button class="scissors" onclick="playGame('scissors')"></button>
+                <button class="rock" onclick="playGame('rock')">👊</button>
+                <button class="paper" onclick="playGame('paper')">🖐️</button>
+            </div>
+
+            <div class="scores">
+                <div class="scoreDisplay" id="scoreDisplay">
+                    Player Score:
+                    <span id="playerScoreDisplay">0</span>
+                </div>
+
+                <div class="scoreDisplay">
+                    Computer Score:
+                    <span id="computerScoreDisplay">0</span>
+                </div>
+            </div>
+
+            <div id="resultDisplay"> </div>
         </div>
 
+        <div class="displays" id="displays">
+            <div id="playerDisplay">PLAYER: <span id="playerChoice"></span></div>
+            <div id="computerDisplay">COMPUTER: <span id="computerChoice"></span></div>
 
-        <div id="playerDisplay">PLAYER: </div>
-        <div id="computerDisplay">COMPUTER: </div>
-        <div id="resultDisplay"></div>
+        </div>
+
     </main>
 
-    <script src="RPS.js"></script>
+
+
+    <script src="/RPS.js"></script>
 </body>
 
 </html>
