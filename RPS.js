@@ -1,3 +1,5 @@
+'use strict';
+
 const choices = [`rock`, `paper`, `scissors`];
 
 const playerDisplay = document.getElementById("playerDisplay");
