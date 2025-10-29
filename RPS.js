@@ -51,3 +51,7 @@ function playGame(playerchoice) {
       break;
   }
 }
+
+if (playerScore >= ) {
+
+}
